@@ -1,11 +1,11 @@
 # MVP Features
 
 ## Users
-- [ ] Create = Users should be able to create an account
+- [x] Create = Create a User in the DB
 
 ## Tweets
-- [ ] Create = Authorized user should be able to create a tweet
-- [ ] Read = All users should be able to see all/individual tweets on MERN-tweet
+- [x] Create = Authorized user should be able to create a tweet
+- [x] Read = All users should be able to see all/individual tweets on MERN-tweet
 - [ ] Update = Authorized users should be able to edit their tweets
 - [ ] Delete = Authorized users should be able to delete their tweet
 
