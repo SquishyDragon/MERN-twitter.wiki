@@ -1,6 +1,5 @@
 # Users
 - [ ] Create = Users should be able to create an account
-- Read = Authorized users should be able to see their "profile" page
 
 # Tweets
 - [ ] Create = Authorized user should be able to create a tweet
